@@ -1,0 +1,98 @@
+/* fons */
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: url('img/pergamii.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #4b3a2f;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+header {
+    font-family: 'MedievalSharp', cursive;
+    background: rgba(255, 235, 180, 0.85);
+    color: #5a331f;
+    padding: 25px;
+    text-align: center;
+    font-size: 42px;
+    text-shadow: 2px 2px 4px #a4713b;
+    border-bottom: 4px double #5a331f;
+}
+
+/* informacio prova */
+.legend {
+    background: rgba(255, 245, 220, 0.9);
+    margin: 30px auto;
+    padding: 30px 40px;
+    max-width: 900px;
+    border: 5px double #a4713b;
+    border-radius: 25px;
+    box-shadow: 5px 5px 20px rgba(0,0,0,0.5);
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/* contenidor editor centrat */
+.editor-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px auto 50px auto;
+    width: 90%;
+    max-width: 1000px;
+}
+
+/* text area gran flow terminal */
+textarea {
+    width: 100%;
+    height: 450px;
+    background-color: #000000;
+    color: #00ff88;
+    border: 4px solid #a4713b;
+    border-radius: 20px;
+    padding: 20px;
+    font-size: 18px;
+    font-family: 'Courier New', monospace;
+    resize: none;
+    outline: none;
+    box-shadow: 0 0 25px #ffeec0;
+}
+
+/* boto flow mediaval */
+button {
+    margin-top: 20px;
+    padding: 15px 35px;
+    font-size: 22px;
+    font-weight: bold;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(90deg, #f7a600, #ffda7f);
+    color: #5a331f;
+    cursor: pointer;
+    box-shadow: 2px 2px 12px rgba(0,0,0,0.5);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #e68a00, #ffd275);
+}
+
+/* sortida de text flow terminal */
+#output {
+    margin-top: 20px;
+    width: 100%;
+    height: 250px;
+    background-color: #000000;
+    color: #00ff88;
+    border-radius: 20px;
+    padding: 20px;
+    font-family: 'Courier New', monospace;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    box-shadow: 0 0 25px #ffeec0;
+    border: 4px solid #a4713b
+}
